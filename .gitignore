@@ -1,0 +1,15 @@
+# Original DAQFactory project, bench records, utilities and vendor installers
+/docs/
+/software/
+/scripts/
+/test.ctl
+
+# Local Python environments and generated files
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.csv
+*.log
+.env
+.env.*
